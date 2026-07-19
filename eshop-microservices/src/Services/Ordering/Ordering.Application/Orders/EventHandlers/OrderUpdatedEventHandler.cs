@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.EventHandlers;
+﻿namespace Ordering.Application.Orders.EventHandlers;
 
 public class OrderUpdatedEventHandler(ILogger<OrderUpdatedEventHandler> logger) : INotificationHandler<OrderUpdatedEvent>
 {

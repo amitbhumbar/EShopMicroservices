@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.Commands.DeleteOrder;
+﻿namespace Ordering.Application.Orders.Commands.DeleteOrder;
 
 public class DeleteOrderHandler(IApplicationDbContext dbContext) : ICommandHandler<DeleteOrderCommand, DeleteOrderResult>
 {
@@ -7,7 +7,7 @@ public class DeleteOrderHandler(IApplicationDbContext dbContext) : ICommandHandl
         var orderId = OrderId.Of(command.OrderId);
         var order = await dbContext.Orders.FindAsync([orderId], cancellationToken: cancellationToken);
 
-        if (order != null)
+        if (order is null)
         {
             throw new OrderNotFoundException(command.OrderId);
         }

@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.EventHandlers;
+﻿namespace Ordering.Application.Orders.EventHandlers;
 
 public class OrderCreatedEventHandler(ILogger<OrderCreatedEventHandler> logger) : INotificationHandler<OrderCreatedEvent>
 {

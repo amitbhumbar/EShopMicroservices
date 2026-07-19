@@ -1,7 +1,7 @@
 ﻿
 using BuildingBlocks.Pegination;
 
-namespace Ordering.Application.Odrers.Queries.GetOrders;
+namespace Ordering.Application.Orders.Queries.GetOrders;
 
 public class GetOrdersHandler(IApplicationDbContext dbContext) : IQueryHandler<GetOrdersQuery, GetOrdersResult>
 {

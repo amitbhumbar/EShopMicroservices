@@ -1,5 +1,5 @@
 ﻿
-using Ordering.Application.Oders.Queries.GetOrdersByName;
+using Ordering.Application.Orders.Queries.GetOrdersByName;
 
 namespace Ordering.API.Endpoints;
 
@@ -12,7 +12,7 @@ public class GetOrderByName : ICarterModule
     {
         app.MapGet("/orders/{orderName}", async (string orderName, ISender sender) =>
         {
-            var result = sender.Send(new GetOrdersByNameQuery(orderName));
+            var result = await sender.Send(new GetOrdersByNameQuery(orderName));
             var response = result.Adapt<GetOrdersByNameResponse>();
 
             return Results.Ok(response);

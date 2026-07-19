@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.Queries.GetOrdersByCustomer;
+﻿namespace Ordering.Application.Orders.Queries.GetOrdersByCustomer;
 
 public class GetOrdersByCustomerHandler(IApplicationDbContext dbContext) 
     : IQueryHandler<GetOrdersByCustomerQuery, GetOrdersByCustomerResult>

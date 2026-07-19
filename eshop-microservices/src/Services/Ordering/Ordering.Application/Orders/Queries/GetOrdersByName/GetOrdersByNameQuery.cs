@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Oders.Queries.GetOrdersByName;
+﻿namespace Ordering.Application.Orders.Queries.GetOrdersByName;
 
 public record GetOrdersByNameQuery(string Name) :IQuery<GetOrdersByNameQueryResult>;
 

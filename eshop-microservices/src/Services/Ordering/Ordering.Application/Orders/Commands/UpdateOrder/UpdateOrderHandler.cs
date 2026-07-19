@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.Commands.UpdateOrder;
+﻿namespace Ordering.Application.Orders.Commands.UpdateOrder;
 
 public class UpdateOrderHandler(IApplicationDbContext dbContext) : ICommandHandler<UpdateOrderCommand, UpdateOrderResult>
 {

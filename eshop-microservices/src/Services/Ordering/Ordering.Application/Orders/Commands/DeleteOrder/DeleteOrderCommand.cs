@@ -1,4 +1,4 @@
-﻿namespace Ordering.Application.Odrers.Commands.DeleteOrder;
+﻿namespace Ordering.Application.Orders.Commands.DeleteOrder;
 
 public record DeleteOrderCommand(Guid OrderId):ICommand<DeleteOrderResult>;
 

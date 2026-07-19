@@ -1,4 +1,4 @@
-﻿using Ordering.Application.Oders.Queries.GetOrdersByCustomer;
+﻿using Ordering.Application.Orders.Queries.GetOrdersByCustomer;
 
 namespace Ordering.API.Endpoints;
 
@@ -11,7 +11,7 @@ public class GetOrdersByCustomer : ICarterModule
     {
         app.MapGet("orders/customer/{customerId}", async (Guid customerId, ISender sender) =>
         { 
-            var result = sender.Send(new GetOrdersByCustomerQuery(customerId));
+            var result = await sender.Send(new GetOrdersByCustomerQuery(customerId));
             var response = result.Adapt<GetOrdersByCustomerResponse>();
 
             return Results.Ok(response);
