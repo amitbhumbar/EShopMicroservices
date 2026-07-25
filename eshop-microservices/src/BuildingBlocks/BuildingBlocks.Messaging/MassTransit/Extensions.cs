@@ -4,11 +4,10 @@ using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
 
 namespace BuildingBlocks.Messaging.MassTransit;
-
-public static class Extensions
+public static class Extentions
 {
     public static IServiceCollection AddMessageBroker
-        (this IServiceCollection services,IConfiguration configuration ,Assembly? assembly = null)
+        (this IServiceCollection services, IConfiguration configuration, Assembly? assembly = null)
     {
         //Implement RabbitMQ MassTransit configuration
         services.AddMassTransit(config =>
