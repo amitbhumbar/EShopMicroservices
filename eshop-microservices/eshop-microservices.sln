@@ -39,6 +39,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApiGetWays", "ApiGetWays", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YarpApiGateway", "src\ApiGetWays\YarpApiGateway\YarpApiGateway.csproj", "{0AC2C8D9-D944-4FBB-A4D9-A5DA124BF54B}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WebApps", "WebApps", "{36784730-93D5-4AFA-B3F5-B5250B1B964A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shopping.Web", "src\WebApps\Shopping.Web\Shopping.Web.csproj", "{72B85A4B-6473-452A-AEDF-7E9D7AA3284D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -89,6 +93,10 @@ Global
 		{0AC2C8D9-D944-4FBB-A4D9-A5DA124BF54B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0AC2C8D9-D944-4FBB-A4D9-A5DA124BF54B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0AC2C8D9-D944-4FBB-A4D9-A5DA124BF54B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72B85A4B-6473-452A-AEDF-7E9D7AA3284D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72B85A4B-6473-452A-AEDF-7E9D7AA3284D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72B85A4B-6473-452A-AEDF-7E9D7AA3284D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72B85A4B-6473-452A-AEDF-7E9D7AA3284D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -108,6 +116,7 @@ Global
 		{2BB2F930-852B-4B4C-A8B1-43686C146EF0} = {9920CC89-AFA7-46DE-A617-C75A2AAE8485}
 		{FAECEABA-1F8B-4EF6-B868-0C808967C28E} = {8148B45E-C8D7-4275-9750-005C1D0AFF34}
 		{0AC2C8D9-D944-4FBB-A4D9-A5DA124BF54B} = {1EF0D2C6-06E6-4BEF-9A7C-76E17095A1BB}
+		{72B85A4B-6473-452A-AEDF-7E9D7AA3284D} = {36784730-93D5-4AFA-B3F5-B5250B1B964A}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FD70FE99-DD1D-491C-81B2-EF5C568F342D}
